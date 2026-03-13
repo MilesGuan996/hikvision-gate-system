@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/visitor/index",
+    "pages/visitor/face-register",
+    "pages/visitor/qrcode-result",
+    "pages/staff/login",
+    "pages/staff/index",
+    "pages/staff/device-detail",
+    "pages/staff/records",
+    "pages/staff/profile"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1890ff",
+    "navigationBarTitleText": "门禁通行系统",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#1890ff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/visitor/index",
+        "text": "访客登记",
+        "iconPath": "images/visitor.png",
+        "selectedIconPath": "images/visitor-active.png"
+      },
+      {
+        "pagePath": "pages/staff/login",
+        "text": "管理",
+        "iconPath": "images/staff.png",
+        "selectedIconPath": "images/staff-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
