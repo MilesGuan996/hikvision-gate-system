@@ -1,7 +1,7 @@
 // app.js
 App({
   globalData: {
-    baseUrl: 'https://your-domain.com/api',
+    baseUrl: 'http://119.29.57.187:3000/api',
     token: '',
     userInfo: null
   },
